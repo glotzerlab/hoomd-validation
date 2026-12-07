@@ -4,7 +4,7 @@ contourpy==1.4.0
     # via matplotlib
 cycler==0.12.1
     # via matplotlib
-filelock==4.2.4
+filelock==4.3.3
     # via signac
 fonttools==4.67.0
     # via matplotlib
